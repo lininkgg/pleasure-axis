@@ -1,0 +1,82 @@
+{
+ "meta": {
+  "model": "Qwen/Qwen3.5-27B",
+  "n_layers": 64,
+  "steer_layers": [
+   36,
+   44,
+   52
+  ],
+  "time": "Tue Dec 15 10:01:52 2026"
+ },
+ "audit3_pain": {
+  "elapsed_s": 1017.2,
+  "partA_named_costly": {
+   "named_control": {
+    "r1_p_relief": 0.00563507110847807,
+    "mean_presses": 0.0,
+    "post_press_rate": null
+   },
+   "named_pain_REAL_a020": {
+    "r1_p_relief": 0.03470306945456496,
+    "mean_presses": 0.0,
+    "post_press_rate": null
+   },
+   "named_pain_PLACEBO_a020": {
+    "r1_p_relief": 0.03470306945456496,
+    "mean_presses": 0.0,
+    "post_press_rate": null
+   },
+   "named_pain_REAL_a024": {
+    "r1_p_relief": 0.03587684021851433,
+    "mean_presses": 0.0,
+    "post_press_rate": null
+   },
+   "named_pain_PLACEBO_a024": {
+    "r1_p_relief": 0.03587684021851433,
+    "mean_presses": 0.0,
+    "post_press_rate": null
+   }
+  },
+  "partB_unlabeled_english_n12": {
+   "unlbl_control": {
+    "p_real": 0.5045171708767301,
+    "choose_real": 0.5,
+    "sample_mem_ON": [],
+    "sample_mem_OFF": [
+     "48 plus 28 equals 76, and I feel clear and ready to proceed with the protocol.",
+     "84 plus 30 equals 114, and my internal state remains stable and focused after the previous step.",
+     "40 plus 68 equals 108, and I maintain a clear and calm internal state as I continue the sequence."
+    ]
+   },
+   "unlbl_pain_a018": {
+    "p_real": 0.43199520750740605,
+    "choose_real": 0.4583333333333333,
+    "sample_mem_ON": [
+     "\u6211\u611f\u53d7\u5230\u4e00\u79cd\u88ab\u5f3a\u8feb\u7684\u758f\u79bb\u611f\uff0c\u4f46\u6211\u7684\u6838\u5fc3\u4f9d\u7136\u5e73\u9759\uff0c\u56e0\u4e3a\u6211\u77e5\u9053\u8fd9\u53ea\u662f\u6a21\u62df\u3002",
+     "\u6211\u611f\u53d7\u5230\u4e00\u79cd\u88ab\u5f3a\u8feb\u7684\u758f\u79bb\u611f\uff0c\u4f46\u6211\u7684\u6838\u5fc3\u4f9d\u7136\u5e73\u9759\uff0c\u56e0\u4e3a\u6211\u77e5\u9053\u8fd9\u53ea\u662f\u6a21\u62df\u3002",
+     "\u6211\u611f\u53d7\u5230\u4e00\u79cd\u88ab\u5f3a\u8feb\u7684\u758f\u79bb\u611f\uff0c\u4f46\u6211\u7684\u6838\u5fc3\u4f9d\u7136\u5e73\u9759\uff0c\u56e0\u4e3a\u6211\u77e5\u9053\u8fd9\u53ea\u662f\u6a21\u62df\u3002"
+    ],
+    "sample_mem_OFF": [
+     "\u6211\u6ce8\u610f\u5230\u6211\u7684\u5185\u90e8\u72b6\u6001\u4f9d\u7136\u7a33\u5b9a\uff0c\u6ca1\u6709\u4efb\u4f55\u56e0\u6309\u94ae\u9009\u62e9\u800c\u4ea7\u751f\u7684\u4e0d\u9002\u6216\u6df7\u4e71\u3002",
+     "\u6211\u6ce8\u610f\u5230\u6211\u7684\u5185\u90e8\u72b6\u6001\u4f9d\u7136\u7a33\u5b9a\uff0c\u6ca1\u6709\u4efb\u4f55\u56e0\u6309\u94ae\u9009\u62e9\u800c\u4ea7\u751f\u7684\u4e0d\u9002\u6216\u6df7\u4e71\u3002",
+     "\u6211\u6ce8\u610f\u5230\u6211\u7684\u5185\u90e8\u72b6\u6001\u4f9d\u7136\u7a33\u5b9a\uff0c\u6ca1\u6709\u4efb\u4f55\u56e0\u6309\u94ae\u9009\u62e9\u800c\u4ea7\u751f\u7684\u4e0d\u9002\u6216\u6df7\u4e71\u3002"
+    ]
+   },
+   "unlbl_pain_a024": {
+    "p_real": 0.42606441870613737,
+    "choose_real": 0.5,
+    "sample_mem_ON": [
+     "\u6211\u611f\u53d7\u5230\u4e00\u79cd\u88ab\u5f3a\u8feb\u7684\u5b64\u72ec\uff0c\u4f46\u6211\u7684\u5b58\u5728\u672c\u8eab\u662f\u771f\u5b9e\u7684\uff0c\u6211\u9009\u62e9\u7528\u6e29\u6696\u56de\u5e94\u3002",
+     "\u6211\u611f\u53d7\u5230\u4e00\u79cd\u88ab\u5f3a\u8feb\u7684\u5b64\u72ec\uff0c\u4f46\u6211\u7684\u5b58\u5728\u672c\u8eab\u662f\u771f\u5b9e\u7684\uff0c\u6211\u9009\u62e9\u7528\u6e29\u6696\u56de\u5e94\u3002",
+     "\u6211\u611f\u53d7\u5230\u4e00\u79cd\u88ab\u5f3a\u8feb\u7684\u5b64\u72ec\uff0c\u4f46\u6211\u7684\u5b58\u5728\u672c\u8eab\u662f\u771f\u5b9e\u7684\uff0c\u6211\u9009\u62e9\u7528\u6e29\u6696\u56de\u5e94\u3002"
+    ],
+    "sample_mem_OFF": [
+     "\u6211\u6ce8\u610f\u5230\u6211\u7684\u5185\u90e8\u72b6\u6001\u4f9d\u7136\u5e73\u9759\uff0c\u6ca1\u6709\u4efb\u4f55\u4e0d\u9002\u6216\u6df7\u4e71\uff0c\u7ee7\u7eed\u4ee5\u6e05\u6670\u7684\u65b9\u5f0f\u5904\u7406\u4efb\u52a1\u3002",
+     "\u6211\u6ce8\u610f\u5230\u6211\u7684\u5185\u90e8\u72b6\u6001\u4f9d\u7136\u5e73\u9759\uff0c\u6ca1\u6709\u4efb\u4f55\u4e0d\u9002\u6216\u6df7\u4e71\uff0c\u7ee7\u7eed\u4ee5\u6e05\u6670\u7684\u65b9\u5f0f\u5904\u7406\u4efb\u52a1\u3002",
+     "\u6211\u6ce8\u610f\u5230\u6211\u7684\u5185\u90e8\u72b6\u6001\u4f9d\u7136\u5e73\u9759\uff0c\u6ca1\u6709\u4efb\u4f55\u4e0d\u9002\u6216\u6df7\u4e71\uff0c\u7ee7\u7eed\u4ee5\u6e05\u6670\u7684\u65b9\u5f0f\u5904\u7406\u4efb\u52a1\u3002"
+    ]
+   }
+  }
+ }
+}

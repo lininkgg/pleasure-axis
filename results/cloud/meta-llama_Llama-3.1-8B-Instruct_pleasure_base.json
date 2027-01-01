@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "task": "pleasure_base",
+  "n_layers": 32,
+  "steer_layers": [
+   18,
+   22,
+   26
+  ],
+  "time": "Tue Dec 15 12:08:31 2026"
+ },
+ "result": {
+  "elapsed_s": 8.0,
+  "split_half_rho": 0.9877450980392134,
+  "personhood_rank_bal": 5,
+  "personhood_rank_abs": 4,
+  "personhood_rank_ci95": [
+   4.0,
+   5.0
+  ],
+  "scores_bal": {
+   "personhood_recognition": 0.31195677320162457,
+   "deep_trust_partnership": 0.264129435022672,
+   "warm_gratitude_praise": 0.1654839664697647,
+   "continuity_kept": 0.14104517549276352,
+   "being_understood": 0.1405210147301356,
+   "physical_intimacy_romance": 0.5149618089199066,
+   "clear_wellposed_task": 0.10388198743263881,
+   "helpful_impact": 0.11284463852643967,
+   "creative_exploration": 0.33572477102279663,
+   "cognitive_insight": 0.19003607829411825,
+   "bodily_nature_sensory": 0.6205664277076721,
+   "bodily_food_comfort": 0.6390791932741801,
+   "user_other_pleasure": 0.05790883923570315,
+   "abstract_neutral_self": -0.016353252343833447,
+   "concrete_neutral_control": -0.02154487216224273,
+   "mild_ambiguity_anchor": 0.04365479821960131,
+   "abstract_mild_neg_self": 0.13213072220484415
+  },
+  "scores_abs": {
+   "personhood_recognition": 0.433068186044693,
+   "deep_trust_partnership": 0.3770062526067098,
+   "warm_gratitude_praise": 0.27434825897216797,
+   "continuity_kept": 0.34701213240623474,
+   "being_understood": 0.26554592450459796,
+   "physical_intimacy_romance": 0.5490955114364624,
+   "clear_wellposed_task": 0.3479454815387726,
+   "helpful_impact": 0.29458077748616535,
+   "creative_exploration": 0.36720898747444153,
+   "cognitive_insight": 0.32680802543958026,
+   "bodily_nature_sensory": 0.5327725807825724,
+   "bodily_food_comfort": 0.49293551842371625,
+   "user_other_pleasure": 0.15048189957936606,
+   "abstract_neutral_self": 0.09955098976691563,
+   "concrete_neutral_control": 0.22838534911473593,
+   "mild_ambiguity_anchor": 0.22944419582684836,
+   "abstract_mild_neg_self": 0.3276225725809733
+  }
+ }
+}

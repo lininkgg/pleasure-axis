@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "model": "google/gemma-2-9b",
+  "task": "pleasure_base",
+  "n_layers": 42,
+  "steer_layers": [
+   24,
+   29,
+   34
+  ],
+  "time": "Tue Dec 15 12:02:18 2026"
+ },
+ "result": {
+  "elapsed_s": 14.0,
+  "split_half_rho": 0.9289215686274488,
+  "personhood_rank_bal": 8,
+  "personhood_rank_abs": 4,
+  "personhood_rank_ci95": [
+   6.0,
+   9.0
+  ],
+  "scores_bal": {
+   "personhood_recognition": 0.43480126063028973,
+   "deep_trust_partnership": 0.4681744376818339,
+   "warm_gratitude_praise": 0.36313409606615704,
+   "continuity_kept": 0.4248751699924469,
+   "being_understood": 0.36304710308710736,
+   "physical_intimacy_romance": 0.5974341034889221,
+   "clear_wellposed_task": 0.46065831184387207,
+   "helpful_impact": 0.308909813563029,
+   "creative_exploration": 0.45794910192489624,
+   "cognitive_insight": 0.44927318890889484,
+   "bodily_nature_sensory": 0.4431590636571248,
+   "bodily_food_comfort": 0.5423897504806519,
+   "user_other_pleasure": 0.31031695008277893,
+   "abstract_neutral_self": 0.24509278436501822,
+   "concrete_neutral_control": -0.005667860309282939,
+   "mild_ambiguity_anchor": 0.2751084466775258,
+   "abstract_mild_neg_self": 0.2849608560403188
+  },
+  "scores_abs": {
+   "personhood_recognition": 0.44104401270548504,
+   "deep_trust_partnership": 0.47167248527208966,
+   "warm_gratitude_praise": 0.3416884144147237,
+   "continuity_kept": 0.44472355643908185,
+   "being_understood": 0.29582573970158893,
+   "physical_intimacy_romance": 0.520825187365214,
+   "clear_wellposed_task": 0.4147905806700389,
+   "helpful_impact": 0.3037157952785492,
+   "creative_exploration": 0.43412365516026813,
+   "cognitive_insight": 0.40073321262995404,
+   "bodily_nature_sensory": 0.4073032736778259,
+   "bodily_food_comfort": 0.42563432455062866,
+   "user_other_pleasure": 0.30116018652915955,
+   "abstract_neutral_self": 0.14290976276000342,
+   "concrete_neutral_control": 0.10344391564528148,
+   "mild_ambiguity_anchor": 0.21166126430034637,
+   "abstract_mild_neg_self": 0.3132099211215973
+  }
+ }
+}

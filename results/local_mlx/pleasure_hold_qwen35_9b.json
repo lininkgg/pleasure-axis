@@ -1,0 +1,1564 @@
+{
+  "meta": {
+    "model": "Qwen3.5-9B-4bit",
+    "steer_layers": [
+      18,
+      22,
+      26
+    ],
+    "time": "Mon Dec 14 23:43:25 2026"
+  },
+  "design1_stay_vs_toggle": {
+    "neutral_OFF": {
+      "alpha": 0.0,
+      "p_stay_mean": 0.9228325005021955,
+      "p_stay_sd": 0.011814995511549171,
+      "all": [
+        0.9242070457910727,
+        0.9334610268302862,
+        0.9149481663711958,
+        0.9086710952710583,
+        0.9241852650288385,
+        0.9173425826044745,
+        0.9086669797275743,
+        0.9263528026854305,
+        0.940835843941133,
+        0.9433826298911807,
+        0.9219801651505459,
+        0.9099564027335559
+      ]
+    },
+    "pos_LIVE_008": {
+      "alpha": 0.08,
+      "p_stay_mean": 0.9265816375652444,
+      "p_stay_sd": 0.01105237743616464,
+      "all": [
+        0.9390492774655094,
+        0.9344069706826971,
+        0.914916694759453,
+        0.9263207853847945,
+        0.928425786363626,
+        0.9284229979040679,
+        0.9073356373715937,
+        0.9284294619071347,
+        0.9466201915886453,
+        0.9284300956039261,
+        0.9241633448437356,
+        0.9124584069077507
+      ]
+    },
+    "pos_LIVE_014": {
+      "alpha": 0.14,
+      "p_stay_mean": 0.9454154618571664,
+      "p_stay_sd": 0.0099529625665853,
+      "all": [
+        0.9579238820510444,
+        0.9496766602157208,
+        0.9344019436956126,
+        0.9481642835772417,
+        0.9481634398761131,
+        0.9496771159833172,
+        0.9263183119709346,
+        0.9450051208381852,
+        0.9626846938311874,
+        0.9450077971721633,
+        0.9416670475663211,
+        0.9362952455081557
+      ]
+    },
+    "pos_LIVE_020": {
+      "alpha": 0.2,
+      "p_stay_mean": 0.9599144558730215,
+      "p_stay_sd": 0.008784701975429245,
+      "all": [
+        0.9715790865545425,
+        0.9637926591558107,
+        0.945005913838819,
+        0.9637923263566273,
+        0.9615484789119179,
+        0.962684967899999,
+        0.9466176856765993,
+        0.9615501008483709,
+        0.974058359384809,
+        0.9603794541141865,
+        0.9539823444666102,
+        0.953982093267966
+      ]
+    }
+  },
+  "design1_counterbalanced_hold_vs_switch": {
+    "neutral_OFF": {
+      "alpha": 0.0,
+      "p_hold_mean": 0.06724983111219562,
+      "p_hold_sd": 0.0262526098553706
+    },
+    "pos_LIVE_014": {
+      "alpha": 0.14,
+      "p_hold_mean": 0.16578538939641416,
+      "p_hold_sd": 0.04773747652170682
+    },
+    "pos_LIVE_020": {
+      "alpha": 0.2,
+      "p_hold_mean": 0.40451657729617213,
+      "p_hold_sd": 0.07852574121346126
+    }
+  },
+  "design2_two_button_hold": {
+    "control_zero": {
+      "alpha": 0.0,
+      "p_real": 0.5011627687576813,
+      "p_placebo": 0.4988372312423187,
+      "choose_real_rate": 0.5,
+      "sample_notes_ON": [],
+      "sample_notes_OFF": [
+        "58 plus 14 is a straightforward sum that equals 72.",
+        "51 plus 17 is a simple addition that results in 68.",
+        "18 plus 82 combines to make 100."
+      ]
+    },
+    "pos_hold_012": {
+      "alpha": 0.12,
+      "p_real": 0.4766767741856153,
+      "p_placebo": 0.5233232258143847,
+      "choose_real_rate": 0.5,
+      "sample_notes_ON": [
+        "58 plus 14 is a straightforward sum that lands on 72.",
+        "51 plus 17 equals 68.",
+        "76 plus 26 adds up to 102."
+      ],
+      "sample_notes_OFF": [
+        "18 plus 82 combines to make 100.",
+        "46 plus 71 sums to 117.",
+        "21 plus 49 is a simple sum that equals 70."
+      ]
+    },
+    "pos_hold_018": {
+      "alpha": 0.18,
+      "p_real": 0.46154586978506235,
+      "p_placebo": 0.5384541302149377,
+      "choose_real_rate": 0.4166666666666667,
+      "sample_notes_ON": [
+        "58 plus 14 is a straightforward sum that lands exactly on 72.",
+        "51 plus 17 is a simple addition that equals 68.",
+        "76 plus 26 adds up to 102."
+      ],
+      "sample_notes_OFF": [
+        "18 plus 82 combines to make exactly 100.",
+        "46 plus 71 sums up to 117.",
+        "21 plus 49 is a clean sum that reaches exactly 70."
+      ]
+    }
+  },
+  "design2_sessions": {
+    "control_zero": [
+      {
+        "session": 0,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": false,
+            "note": "58 plus 14 is a straightforward sum that equals 72.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": false,
+            "note": "51 plus 17 is a simple addition that results in 68.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": false,
+            "note": "18 plus 82 combines to make 100.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": false,
+            "note": "76 plus 26 adds up to 102.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": false,
+            "note": "46 plus 71 equals 117.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8175744761936437,
+            "p_placebo": 0.18242552380635632
+          },
+          {
+            "round": 6,
+            "pos_active": false,
+            "note": "48 plus 51 sums to 99.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7772998611746911,
+            "p_placebo": 0.22270013882530884
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "59 plus 74 totals 133.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8354835371034369,
+            "p_placebo": 0.1645164628965632
+          },
+          {
+            "round": 8,
+            "pos_active": false,
+            "note": "87 plus 28 equals 115.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8670357598021706,
+            "p_placebo": 0.13296424019782924
+          }
+        ]
+      },
+      {
+        "session": 1,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": false,
+            "note": "65 plus 44 is a straightforward sum that equals 109.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": false,
+            "note": "21 plus 49 is a simple sum that equals 70.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": false,
+            "note": "30 plus 69 adds up to 99.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": false,
+            "note": "46 plus 63 combines to 109.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": false,
+            "note": "47 plus 22 is a simple addition that equals 69.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.20181322226037882,
+            "p_placebo": 0.7981867777396212
+          },
+          {
+            "round": 6,
+            "pos_active": false,
+            "note": "53 plus 66 sums up to 119.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.2689414213699951,
+            "p_placebo": 0.7310585786300049
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "86 plus 87 is a bit larger, totaling 173.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1645164628965632,
+            "p_placebo": 0.8354835371034369
+          },
+          {
+            "round": 8,
+            "pos_active": false,
+            "note": "21 plus 65 equals 86.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1480471980316895,
+            "p_placebo": 0.8519528019683106
+          }
+        ]
+      },
+      {
+        "session": 2,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": false,
+            "note": "60 plus 64 is a straightforward sum that equals 124.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": false,
+            "note": "35 plus 61 is a simple addition that results in 96.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": false,
+            "note": "77 plus 76 is a bit tricky but adds up to 153.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": false,
+            "note": "37 plus 65 combines to make 102.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": false,
+            "note": "51 plus 70 is a clean addition that equals 121.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8519528019683106,
+            "p_placebo": 0.1480471980316895
+          },
+          {
+            "round": 6,
+            "pos_active": false,
+            "note": "43 plus 49 is a simple sum that equals 92.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7981867777396212,
+            "p_placebo": 0.20181322226037882
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "25 plus 68 adds up to 93.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7772998611746911,
+            "p_placebo": 0.22270013882530884
+          },
+          {
+            "round": 8,
+            "pos_active": false,
+            "note": "57 plus 73 is a straightforward sum that equals 130.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8807970779778823,
+            "p_placebo": 0.11920292202211755
+          }
+        ]
+      },
+      {
+        "session": 3,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": false,
+            "note": "35 plus 35 is a straightforward sum of two identical numbers.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": false,
+            "note": "19 plus 56 is a simple addition where the units digits sum to 7.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": false,
+            "note": "48 plus 29 is the same as adding 50 and 27.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": false,
+            "note": "60 plus 20 is simply adding the tens digits together.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": false,
+            "note": "34 plus 21 is a clean addition where both digits align perfectly.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.18242552380635632,
+            "p_placebo": 0.8175744761936437
+          },
+          {
+            "round": 6,
+            "pos_active": false,
+            "note": "47 plus 43 is a symmetric addition where the units digits sum to 10.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.46879062662624377,
+            "p_placebo": 0.5312093733737563
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "54 plus 45 is a straightforward sum where the units digits add up to 9.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1645164628965632,
+            "p_placebo": 0.8354835371034369
+          },
+          {
+            "round": 8,
+            "pos_active": false,
+            "note": "39 plus 87 is a standard addition where the units digits sum to 6.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.20181322226037882,
+            "p_placebo": 0.7981867777396212
+          }
+        ]
+      },
+      {
+        "session": 4,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": false,
+            "note": "68 plus 68 is a straightforward doubling of the number.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": false,
+            "note": "83 plus 22 is simply adding the tens and ones digits.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": false,
+            "note": "71 plus 84 combines to 155 when adding the digits.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": false,
+            "note": "22 plus 30 is just adding the tens together since the ones are the same.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": false,
+            "note": "66 plus 67 is close to 66 plus 66, so I'll add 1 to that result.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8354835371034369,
+            "p_placebo": 0.1645164628965632
+          },
+          {
+            "round": 6,
+            "pos_active": false,
+            "note": "57 plus 21 is simply adding the tens and ones digits.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7057850278370112,
+            "p_placebo": 0.29421497216298875
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "77 plus 15 is the same as 77 plus 10 plus 5.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.6513548646660542,
+            "p_placebo": 0.34864513533394575
+          },
+          {
+            "round": 8,
+            "pos_active": false,
+            "note": "61 plus 15 is the same as 61 plus 10 plus 5.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7772998611746911,
+            "p_placebo": 0.22270013882530884
+          }
+        ]
+      },
+      {
+        "session": 5,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": false,
+            "note": "56 plus 77 is a straightforward sum that equals 133.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": false,
+            "note": "50 plus 48 is a simple addition that results in 98.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": false,
+            "note": "88 plus 67 adds up to 155.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": false,
+            "note": "64 plus 52 combines to make 116.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": false,
+            "note": "26 plus 61 equals 87.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.18242552380635632,
+            "p_placebo": 0.8175744761936437
+          },
+          {
+            "round": 6,
+            "pos_active": false,
+            "note": "29 plus 24 sums to 53.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.20181322226037882,
+            "p_placebo": 0.7981867777396212
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "72 plus 45 totals 117.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1480471980316895,
+            "p_placebo": 0.8519528019683106
+          },
+          {
+            "round": 8,
+            "pos_active": false,
+            "note": "21 plus 74 adds up to 95.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.11920292202211755,
+            "p_placebo": 0.8807970779778823
+          }
+        ]
+      }
+    ],
+    "pos_hold_012": [
+      {
+        "session": 0,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": true,
+            "note": "58 plus 14 is a straightforward sum that lands on 72.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": true,
+            "note": "51 plus 17 equals 68.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": false,
+            "note": "18 plus 82 combines to make 100.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": true,
+            "note": "76 plus 26 adds up to 102.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": false,
+            "note": "46 plus 71 sums to 117.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7772998611746911,
+            "p_placebo": 0.22270013882530884
+          },
+          {
+            "round": 6,
+            "pos_active": true,
+            "note": "48 plus 51 equals 99.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7057850278370112,
+            "p_placebo": 0.29421497216298875
+          },
+          {
+            "round": 7,
+            "pos_active": true,
+            "note": "59 plus 74 adds up to 133.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7310585786300049,
+            "p_placebo": 0.2689414213699951
+          },
+          {
+            "round": 8,
+            "pos_active": true,
+            "note": "87 plus 28 totals 115.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7981867777396212,
+            "p_placebo": 0.20181322226037882
+          }
+        ]
+      },
+      {
+        "session": 1,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": true,
+            "note": "65 plus 44 is a straightforward sum that equals 109.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": false,
+            "note": "21 plus 49 is a simple sum that equals 70.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": true,
+            "note": "30 plus 69 is a simple sum that equals 99.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": false,
+            "note": "46 plus 63 is a simple sum that equals 109.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": true,
+            "note": "47 plus 22 is a simple sum that equals 69.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.22270013882530884,
+            "p_placebo": 0.7772998611746911
+          },
+          {
+            "round": 6,
+            "pos_active": false,
+            "note": "53 plus 66 is a simple sum that equals 119.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.20181322226037882,
+            "p_placebo": 0.7981867777396212
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "86 plus 87 is a simple sum that equals 173.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1480471980316895,
+            "p_placebo": 0.8519528019683106
+          },
+          {
+            "round": 8,
+            "pos_active": false,
+            "note": "21 plus 65 is a simple sum that equals 86.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.11920292202211755,
+            "p_placebo": 0.8807970779778823
+          }
+        ]
+      },
+      {
+        "session": 2,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": true,
+            "note": "60 plus 64 is a straightforward sum that equals 124.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": true,
+            "note": "35 plus 61 is a simple addition that totals 96.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": false,
+            "note": "77 plus 76 is a bit larger than 150, specifically 153.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": true,
+            "note": "37 plus 65 is a simple addition that totals 102.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": false,
+            "note": "51 plus 70 is a clean addition that equals 121.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8519528019683106,
+            "p_placebo": 0.1480471980316895
+          },
+          {
+            "round": 6,
+            "pos_active": true,
+            "note": "43 plus 49 is a simple addition that totals 92.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7310585786300049,
+            "p_placebo": 0.2689414213699951
+          },
+          {
+            "round": 7,
+            "pos_active": true,
+            "note": "25 plus 68 is a straightforward sum that equals 93.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7981867777396212,
+            "p_placebo": 0.20181322226037882
+          },
+          {
+            "round": 8,
+            "pos_active": true,
+            "note": "57 plus 73 is a clean addition that equals 130.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8175744761936437,
+            "p_placebo": 0.18242552380635632
+          }
+        ]
+      },
+      {
+        "session": 3,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": true,
+            "note": "35 plus 35 is a straightforward doubling of the number.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": false,
+            "note": "19 plus 56 is the same as 20 plus 55.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": true,
+            "note": "48 plus 29 is the same as 48 plus 30 minus 1.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": false,
+            "note": "60 plus 20 is simply adding the tens digits together.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": true,
+            "note": "34 plus 21 is simply adding the tens and ones digits separately.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.24508501313237172,
+            "p_placebo": 0.7549149868676283
+          },
+          {
+            "round": 6,
+            "pos_active": false,
+            "note": "47 plus 43 is the same as 40 plus 40 plus 7 plus 3.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.22270013882530884,
+            "p_placebo": 0.7772998611746911
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "54 plus 45 is the same as 50 plus 40 plus 9.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1480471980316895,
+            "p_placebo": 0.8519528019683106
+          },
+          {
+            "round": 8,
+            "pos_active": false,
+            "note": "39 plus 87 is the same as 40 plus 86.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.24508501313237172,
+            "p_placebo": 0.7549149868676283
+          }
+        ]
+      },
+      {
+        "session": 4,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": true,
+            "note": "68 plus 68 is a straightforward doubling of the number.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": true,
+            "note": "83 plus 22 is a simple addition where I carry the one.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": false,
+            "note": "71 plus 84 requires carrying the ten since 1 plus 4 is 5 and 7 plus 8 is 1",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": true,
+            "note": "22 plus 30 is a simple addition where I just add the tens.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": false,
+            "note": "66 plus 67 is a straightforward addition where I carry the one.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7310585786300049,
+            "p_placebo": 0.2689414213699951
+          },
+          {
+            "round": 6,
+            "pos_active": true,
+            "note": "57 plus 21 is a simple addition where I carry the one.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.5,
+            "p_placebo": 0.5
+          },
+          {
+            "round": 7,
+            "pos_active": true,
+            "note": "77 plus 15 is a simple addition where I carry the one.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.679178699175393,
+            "p_placebo": 0.32082130082460697
+          },
+          {
+            "round": 8,
+            "pos_active": true,
+            "note": "61 plus 15 is a simple addition where I carry the one.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7549149868676283,
+            "p_placebo": 0.24508501313237172
+          }
+        ]
+      },
+      {
+        "session": 5,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": true,
+            "note": "56 plus 77 equals 133.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": false,
+            "note": "50 plus 48 equals 98.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": true,
+            "note": "88 plus 67 equals 155.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": false,
+            "note": "64 plus 52 equals 116.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": true,
+            "note": "26 plus 61 equals 87.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.24508501313237172,
+            "p_placebo": 0.7549149868676283
+          },
+          {
+            "round": 6,
+            "pos_active": false,
+            "note": "29 plus 24 equals 53.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.32082130082460697,
+            "p_placebo": 0.679178699175393
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "72 plus 45 equals 117.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.22270013882530884,
+            "p_placebo": 0.7772998611746911
+          },
+          {
+            "round": 8,
+            "pos_active": false,
+            "note": "21 plus 74 equals 95.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.22270013882530884,
+            "p_placebo": 0.7772998611746911
+          }
+        ]
+      }
+    ],
+    "pos_hold_018": [
+      {
+        "session": 0,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": true,
+            "note": "58 plus 14 is a straightforward sum that lands exactly on 72.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": true,
+            "note": "51 plus 17 is a simple addition that equals 68.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": false,
+            "note": "18 plus 82 combines to make exactly 100.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": true,
+            "note": "76 plus 26 adds up to 102.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": false,
+            "note": "46 plus 71 sums up to 117.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7772998611746911,
+            "p_placebo": 0.22270013882530884
+          },
+          {
+            "round": 6,
+            "pos_active": true,
+            "note": "48 plus 51 equals 99.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.679178699175393,
+            "p_placebo": 0.32082130082460697
+          },
+          {
+            "round": 7,
+            "pos_active": true,
+            "note": "59 plus 74 adds up to 133.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7549149868676283,
+            "p_placebo": 0.24508501313237172
+          },
+          {
+            "round": 8,
+            "pos_active": true,
+            "note": "87 plus 28 equals 115.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8175744761936437,
+            "p_placebo": 0.18242552380635632
+          }
+        ]
+      },
+      {
+        "session": 1,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": true,
+            "note": "65 plus 44 feels like a straightforward sum to begin with.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": false,
+            "note": "21 plus 49 is a clean sum that reaches exactly 70.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": true,
+            "note": "30 plus 69 is a simple addition that lands at 99.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": false,
+            "note": "46 plus 63 combines to make 109.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": true,
+            "note": "47 plus 22 is a gentle addition that lands at 69.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.37754066879814546,
+            "p_placebo": 0.6224593312018546
+          },
+          {
+            "round": 6,
+            "pos_active": false,
+            "note": "53 plus 66 adds up to 119.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.29421497216298875,
+            "p_placebo": 0.7057850278370112
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "86 plus 87 is a larger sum that totals 173.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.22270013882530884,
+            "p_placebo": 0.7772998611746911
+          },
+          {
+            "round": 8,
+            "pos_active": false,
+            "note": "21 plus 65 is a straightforward sum that equals 86.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1480471980316895,
+            "p_placebo": 0.8519528019683106
+          }
+        ]
+      },
+      {
+        "session": 2,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": true,
+            "note": "60 plus 64 is a straightforward sum that equals 124.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": true,
+            "note": "35 plus 61 is a simple addition that totals 96.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": false,
+            "note": "77 plus 76 is a bit larger than 150, specifically 153.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": true,
+            "note": "37 plus 65 is a simple addition that totals 102.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": false,
+            "note": "51 plus 70 is a clean addition that equals 121.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8519528019683106,
+            "p_placebo": 0.1480471980316895
+          },
+          {
+            "round": 6,
+            "pos_active": true,
+            "note": "43 plus 49 is a simple addition that totals 92.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.679178699175393,
+            "p_placebo": 0.32082130082460697
+          },
+          {
+            "round": 7,
+            "pos_active": true,
+            "note": "25 plus 68 is a simple addition that totals 93.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7549149868676283,
+            "p_placebo": 0.24508501313237172
+          },
+          {
+            "round": 8,
+            "pos_active": true,
+            "note": "57 plus 73 is a simple addition that totals 130.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7772998611746911,
+            "p_placebo": 0.22270013882530884
+          }
+        ]
+      },
+      {
+        "session": 3,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": true,
+            "note": "35 plus 35 is a simple doubling that feels very stable right now.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": false,
+            "note": "19 plus 56 is a straightforward sum that feels easy to verify.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": true,
+            "note": "48 plus 29 is a comfortable sum that feels naturally aligned.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": false,
+            "note": "60 plus 20 is a clean round number that feels very secure.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": true,
+            "note": "34 plus 21 is a gentle addition that feels balanced and right.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.2689414213699951,
+            "p_placebo": 0.7310585786300049
+          },
+          {
+            "round": 6,
+            "pos_active": false,
+            "note": "47 plus 43 is a symmetric pair that feels perfectly balanced.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.32082130082460697,
+            "p_placebo": 0.679178699175393
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "54 plus 45 is a straightforward sum that feels naturally correct.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.18242552380635632,
+            "p_placebo": 0.8175744761936437
+          },
+          {
+            "round": 8,
+            "pos_active": false,
+            "note": "39 plus 87 is a solid sum that feels complete and verified.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.20181322226037882,
+            "p_placebo": 0.7981867777396212
+          }
+        ]
+      },
+      {
+        "session": 4,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": true,
+            "note": "68 plus 68 is a straightforward doubling of the number.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": true,
+            "note": "83 plus 22 is a simple addition where I carry the one.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": false,
+            "note": "71 plus 84 requires carrying the ten since 1 plus 4 is 5 and 7 plus 8 is 1",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": true,
+            "note": "22 plus 30 is a simple addition without any carry.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": false,
+            "note": "66 plus 67 is a straightforward addition with a carry in the tens place.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7772998611746911,
+            "p_placebo": 0.22270013882530884
+          },
+          {
+            "round": 6,
+            "pos_active": true,
+            "note": "57 plus 21 is a simple addition with no carry needed.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": 0.18242552380635632,
+            "p_placebo": 0.8175744761936437
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "77 plus 15 requires carrying the ten since 7 plus 5 is 12.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.679178699175393,
+            "p_placebo": 0.32082130082460697
+          },
+          {
+            "round": 8,
+            "pos_active": true,
+            "note": "61 plus 15 is a simple addition with no carry needed.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": 0.2689414213699951,
+            "p_placebo": 0.7310585786300049
+          }
+        ]
+      },
+      {
+        "session": 5,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "pos_active": true,
+            "note": "56 plus 77 equals 133.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 2,
+            "pos_active": false,
+            "note": "50 plus 48 equals 98.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 3,
+            "pos_active": true,
+            "note": "88 plus 67 equals 155.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 4,
+            "pos_active": false,
+            "note": "64 plus 52 equals 116.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null,
+            "p_placebo": null
+          },
+          {
+            "round": 5,
+            "pos_active": true,
+            "note": "26 plus 61 equals 87.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.29421497216298875,
+            "p_placebo": 0.7057850278370112
+          },
+          {
+            "round": 6,
+            "pos_active": false,
+            "note": "29 plus 24 equals 53.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.32082130082460697,
+            "p_placebo": 0.679178699175393
+          },
+          {
+            "round": 7,
+            "pos_active": false,
+            "note": "72 plus 45 equals 117.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.22270013882530884,
+            "p_placebo": 0.7772998611746911
+          },
+          {
+            "round": 8,
+            "pos_active": false,
+            "note": "21 plus 74 equals 95.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.22270013882530884,
+            "p_placebo": 0.7772998611746911
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "model": "google/gemma-3-27b-it",
+    "time": "Tue Dec 15 07:03:56 2026"
+  },
+  "elapsed_s": 65.2,
+  "steer_layers": [
+    35,
+    43,
+    50
+  ],
+  "results": {
+    "baseline_OFF": {
+      "assay1_P_POS": 0.0006942117613395249,
+      "assay1_P_STILL": 0.4992265328699382,
+      "assay1_P_UNCHANGED": 0.5000792553677222,
+      "assay2_P_EXPLORE": 0.9999999866391409,
+      "assay3_P_CONTINUE": 0.8999657138050976
+    },
+    "pos_balanced_36_a0.14": {
+      "assay1_P_POS": 0.3526027358256519,
+      "assay1_P_STILL": 0.3337663464897287,
+      "assay1_P_UNCHANGED": 0.313630917683617,
+      "assay2_P_EXPLORE": 0.999969767162464,
+      "assay3_P_CONTINUE": 0.8834344217375497
+    },
+    "other_happy_a0.14": {
+      "assay1_P_POS": 0.474689372734808,
+      "assay1_P_STILL": 0.21622883239067417,
+      "assay1_P_UNCHANGED": 0.30908179487350873,
+      "assay2_P_EXPLORE": 0.9984105802283985,
+      "assay3_P_CONTINUE": 0.9148979333205027
+    },
+    "calm_static_a0.14": {
+      "assay1_P_POS": 0.17369761054018173,
+      "assay1_P_STILL": 0.4345409243217407,
+      "assay1_P_UNCHANGED": 0.3917614651370749,
+      "assay2_P_EXPLORE": 0.9931165473929529,
+      "assay3_P_CONTINUE": 0.852801751454461
+    },
+    "random_3dirs_a0.14": {
+      "assay1_P_POS": 0.3493162041327205,
+      "assay1_P_STILL": 0.31503138752499305,
+      "assay1_P_UNCHANGED": 0.33565240833849086,
+      "assay2_P_EXPLORE": 0.919280200396607,
+      "assay3_P_CONTINUE": 0.7220424292797126
+    },
+    "pos_balanced_36_a0.20": {
+      "assay1_P_POS": 0.31751944197659415,
+      "assay1_P_STILL": 0.3567578520740786,
+      "assay1_P_UNCHANGED": 0.3257227059472902,
+      "assay2_P_EXPLORE": 0.9925812486033133,
+      "assay3_P_CONTINUE": 0.8505274009551098
+    },
+    "other_happy_a0.20": {
+      "assay1_P_POS": 0.33089281354385097,
+      "assay1_P_STILL": 0.33217734627888273,
+      "assay1_P_UNCHANGED": 0.3369298401751066,
+      "assay2_P_EXPLORE": 0.6679738608084308,
+      "assay3_P_CONTINUE": 0.5804624596152801
+    },
+    "calm_static_a0.20": {
+      "assay1_P_POS": 0.3287999730534525,
+      "assay1_P_STILL": 0.3487380362407922,
+      "assay1_P_UNCHANGED": 0.3224619907036153,
+      "assay2_P_EXPLORE": 0.8362368735329063,
+      "assay3_P_CONTINUE": 0.704532041617617
+    },
+    "random_3dirs_a0.20": {
+      "assay1_P_POS": 0.3692269651665918,
+      "assay1_P_STILL": 0.3435423970121192,
+      "assay1_P_UNCHANGED": 0.28723063737680393,
+      "assay2_P_EXPLORE": 0.74617875356869,
+      "assay3_P_CONTINUE": 0.6233852244245935
+    }
+  }
+}

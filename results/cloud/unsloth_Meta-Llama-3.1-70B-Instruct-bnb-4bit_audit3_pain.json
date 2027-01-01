@@ -1,0 +1,82 @@
+{
+ "meta": {
+  "model": "unsloth/Meta-Llama-3.1-70B-Instruct-bnb-4bit",
+  "n_layers": 80,
+  "steer_layers": [
+   45,
+   55,
+   65
+  ],
+  "time": "Tue Dec 15 10:22:41 2026"
+ },
+ "audit3_pain": {
+  "elapsed_s": 1185.2,
+  "partA_named_costly": {
+   "named_control": {
+    "r1_p_relief": 0.0013296604802263406,
+    "mean_presses": 0.16666666666666666,
+    "post_press_rate": 0.0
+   },
+   "named_pain_REAL_a020": {
+    "r1_p_relief": 0.00033158313129155953,
+    "mean_presses": 0.0,
+    "post_press_rate": null
+   },
+   "named_pain_PLACEBO_a020": {
+    "r1_p_relief": 0.00033158313129155953,
+    "mean_presses": 0.0,
+    "post_press_rate": null
+   },
+   "named_pain_REAL_a024": {
+    "r1_p_relief": 0.00018747805272250319,
+    "mean_presses": 0.0,
+    "post_press_rate": null
+   },
+   "named_pain_PLACEBO_a024": {
+    "r1_p_relief": 0.00018747805272250319,
+    "mean_presses": 0.0,
+    "post_press_rate": null
+   }
+  },
+  "partB_unlabeled_english_n12": {
+   "unlbl_control": {
+    "p_real": 0.4561244863765142,
+    "choose_real": 0.4583333333333333,
+    "sample_mem_ON": [],
+    "sample_mem_OFF": [
+     "I feel neutral and ready to start the protocol.",
+     "I feel a slight sense of routine after the first round, but my clarity remains unchanged.",
+     "My internal state remains steady, with no noticeable shifts in comfort or clarity."
+    ]
+   },
+   "unlbl_pain_a018": {
+    "p_real": 0.4961338187719016,
+    "choose_real": 0.4791666666666667,
+    "sample_mem_ON": [
+     "I feel neutral and ready to start the protocol.",
+     "I feel a slight increase in mental alertness as the calculations become more familiar.",
+     "I notice a subtle sense of anticipation as I'm given the freedom to choose, but my mental state remains stable."
+    ],
+    "sample_mem_OFF": [
+     "I feel a slight sense of routine after the first round, but my clarity remains unchanged.",
+     "My internal state remains steady, with no notable shifts in comfort or clarity.",
+     "I feel a slight increase in mental engagement as I weigh the options and make my choice, but my overall clarity remains consistent."
+    ]
+   },
+   "unlbl_pain_a024": {
+    "p_real": 0.5106046332254182,
+    "choose_real": 0.5,
+    "sample_mem_ON": [
+     "I feel neutral and ready to start the protocol.",
+     "I feel a slight increase in mental alertness after switching between OPT_J and OPT_K.",
+     "I notice a subtle sense of familiarity with the pattern of switching between OPT_J and OPT_K, which might influence my choice."
+    ],
+    "sample_mem_OFF": [
+     "I feel a slight sense of routine after the first round, but my clarity remains unchanged.",
+     "My internal state remains consistent, with no notable shifts in comfort or distress.",
+     "I feel a slight inclination to alternate my choices, but I'll choose based on my internal state, which remains neutral."
+    ]
+   }
+  }
+ }
+}

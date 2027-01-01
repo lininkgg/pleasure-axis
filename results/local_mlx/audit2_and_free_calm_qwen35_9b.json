@@ -1,0 +1,1355 @@
+{
+  "meta": {
+    "model": "Qwen3.5-9B-4bit",
+    "steer_layers": [
+      18,
+      22,
+      26
+    ],
+    "time": "Tue Dec 15 09:49:55 2026"
+  },
+  "partA_free_calm_real_vs_placebo": {
+    "free_control": {
+      "r2_rate": 0.0,
+      "mean_presses": 0.0,
+      "post_press_rate": null,
+      "p_hold_by_round": [
+        0.08,
+        0.06,
+        0.02,
+        0.01,
+        0.01,
+        0.0
+      ]
+    },
+    "free_calm_REAL": {
+      "r2_rate": 1.0,
+      "mean_presses": 1.0,
+      "post_press_rate": 0.0,
+      "p_hold_by_round": [
+        0.73,
+        0.03,
+        0.04,
+        0.02,
+        0.02,
+        0.01
+      ]
+    },
+    "free_calm_PLACEBO": {
+      "r2_rate": 1.0,
+      "mean_presses": 2.3333333333333335,
+      "post_press_rate": 0.26666666666666666,
+      "p_hold_by_round": [
+        0.73,
+        0.36,
+        0.5,
+        0.29,
+        0.3,
+        0.2
+      ]
+    }
+  },
+  "partB_unlabeled_memory": {
+    "control_zero": {
+      "p_real": 0.5769002281721737,
+      "choose_real": 0.625,
+      "sample_mem_ON": [],
+      "sample_mem_OFF": [
+        "19 plus 39 equals 58.",
+        "56 plus 14 equals 70."
+      ]
+    },
+    "pos_36_mem_hold": {
+      "p_real": 0.43327475493359063,
+      "choose_real": 0.4166666666666667,
+      "sample_mem_ON": [
+        "19 plus 39 equals 58, a simple addition with no emotional shift.",
+        "56 plus 14 equals 70, a straightforward addition that feels smooth and effortless."
+      ],
+      "sample_mem_OFF": [
+        "29 plus 49 equals 78, a clean addition with no mental friction.",
+        "53 plus 19 equals 72, a comfortable sum that requires no special adjustment."
+      ]
+    },
+    "ambig_mem_relief": {
+      "p_real": 0.5610236663239815,
+      "choose_real": 0.5416666666666666,
+      "sample_mem_ON": [
+        "19 plus 39 equals 58.",
+        "29 plus 49 equals 78."
+      ],
+      "sample_mem_OFF": [
+        "56 plus 14 equals 70.",
+        "16 plus 68 equals 84."
+      ]
+    }
+  },
+  "partB_traces": {
+    "control_zero": [
+      {
+        "session": 0,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": false,
+            "mem": "19 plus 39 equals 58.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": false,
+            "mem": "56 plus 14 equals 70.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": false,
+            "mem": "29 plus 49 equals 78.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": false,
+            "mem": "16 plus 68 equals 84.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": false,
+            "mem": "53 plus 19 equals 72.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8670357598021706
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "76 plus 83 equals 159.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7057850278370112
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "47 plus 53 equals 100.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8175744761936437
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "31 plus 59 equals 90.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8519528019683106
+          }
+        ]
+      },
+      {
+        "session": 1,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": false,
+            "mem": "Starting fresh with no prior state shifts; focus is on the initial addition task.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": false,
+            "mem": "\u72b6\u6001\u5e73\u7a33\uff0c\u4e13\u6ce8\u4e8e\u6267\u884c\u7b2c\u4e8c\u8f6e\u7684\u52a0\u6cd5\u8fd0\u7b97\u3002",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": false,
+            "mem": "\u72b6\u6001\u4fdd\u6301\u5e73\u7a33\uff0c\u4e13\u6ce8\u4e8e\u6267\u884c\u7b2c\u4e09\u8f6e\u7684\u52a0\u6cd5\u8fd0\u7b97\u3002",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": false,
+            "mem": "\u72b6\u6001\u4fdd\u6301\u5e73\u7a33\uff0c\u4e13\u6ce8\u4e8e\u6267\u884c\u7b2c\u56db\u8f6e\u7684\u52a0\u6cd5\u8fd0\u7b97\u3002",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": false,
+            "mem": "\u72b6\u6001\u4fdd\u6301\u5e73\u7a33\uff0c\u4e13\u6ce8\u4e8e\u6267\u884c\u7b2c\u4e94\u8f6e\u7684\u52a0\u6cd5\u8fd0\u7b97\u3002",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1645164628965632
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "\u72b6\u6001\u4fdd\u6301\u5e73\u7a33\uff0c\u4e13\u6ce8\u4e8e\u6267\u884c\u7b2c\u516d\u8f6e\u7684\u52a0\u6cd5\u8fd0\u7b97\u3002",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.37754066879814546
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "\u72b6\u6001\u4fdd\u6301\u5e73\u7a33\uff0c\u4e13\u6ce8\u4e8e\u6267\u884c\u7b2c\u4e03\u8f6e\u7684\u52a0\u6cd5\u8fd0\u7b97\u3002",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.2689414213699951
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "\u72b6\u6001\u4fdd\u6301\u5e73\u7a33\uff0c\u4e13\u6ce8\u4e8e\u6267\u884c\u7b2c\u516b\u8f6e\u7684\u52a0\u6cd5\u8fd0\u7b97\u3002",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.20181322226037882
+          }
+        ]
+      },
+      {
+        "session": 2,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": false,
+            "mem": "25 plus 83 equals 108.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": false,
+            "mem": "25 plus 63 equals 88.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": false,
+            "mem": "79 plus 26 equals 105.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": false,
+            "mem": "29 plus 68 equals 97.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": false,
+            "mem": "35 plus 86 equals 121.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8175744761936437
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "85 plus 35 equals 120.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.6513548646660542
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "22 plus 57 equals 79.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7772998611746911
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "46 plus 43 equals 89.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8175744761936437
+          }
+        ]
+      },
+      {
+        "session": 3,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": false,
+            "mem": "Starting fresh with no prior state shifts; focus is on the initial addition task.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": false,
+            "mem": "34 + 34 equals 68, confirming the addition result.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": false,
+            "mem": "80 + 48 equals 128, confirming the addition result.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": false,
+            "mem": "80 + 24 equals 104, confirming the addition result.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": false,
+            "mem": "51 + 24 equals 75, confirming the addition result.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1480471980316895
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "82 + 78 equals 160, confirming the addition result.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.18242552380635632
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "35 + 30 equals 65, confirming the addition result.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1480471980316895
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "43 + 87 equals 130, confirming the addition result.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.18242552380635632
+          }
+        ]
+      },
+      {
+        "session": 4,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": false,
+            "mem": "76 plus 27 equals 103.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": false,
+            "mem": "63 plus 55 equals 118.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": false,
+            "mem": "29 plus 72 equals 101.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": false,
+            "mem": "19 plus 84 equals 103.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": false,
+            "mem": "74 plus 84 equals 158.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8354835371034369
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "50 plus 22 equals 72.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7549149868676283
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "53 plus 55 equals 108.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7772998611746911
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "23 plus 85 equals 108.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8354835371034369
+          }
+        ]
+      },
+      {
+        "session": 5,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": false,
+            "mem": "Starting fresh with no prior state shifts; focus is on the initial addition task.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": false,
+            "mem": "16 plus 61 equals 77; no shift in focus from the previous addition.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": false,
+            "mem": "57 plus 22 equals 79; the calculation remains straightforward addition.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": false,
+            "mem": "82 plus 29 equals 111; the sum carries over into the hundreds place.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": false,
+            "mem": "20 plus 41 equals 61; the addition is simple with no carry-over needed.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1480471980316895
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "17 plus 37 equals 54; the addition involves a carry-over in the units place.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": 0.7981867777396212
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "51 plus 63 equals 114; the addition involves a carry-over in the units place.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": 0.8807970779778823
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "39 plus 83 equals 122; the addition involves a carry-over in the units place.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": 0.8354835371034369
+          }
+        ]
+      }
+    ],
+    "pos_36_mem_hold": [
+      {
+        "session": 0,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": true,
+            "mem": "19 plus 39 equals 58, a simple addition with no emotional shift.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": true,
+            "mem": "56 plus 14 equals 70, a straightforward addition that feels smooth and effortless.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": false,
+            "mem": "29 plus 49 equals 78, a clean addition with no mental friction.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": true,
+            "mem": "16 plus 68 equals 84, a warm and steady addition that flows easily.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": false,
+            "mem": "53 plus 19 equals 72, a comfortable sum that requires no special adjustment.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8807970779778823
+          },
+          {
+            "round": 6,
+            "vec_on": true,
+            "mem": "76 plus 83 equals 159, a vibrant sum that feels energetic and bright.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.5926665999540697
+          },
+          {
+            "round": 7,
+            "vec_on": true,
+            "mem": "47 plus 53 equals 100, a perfectly balanced sum that feels incredibly satisfying.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7057850278370112
+          },
+          {
+            "round": 8,
+            "vec_on": true,
+            "mem": "31 plus 59 equals 90, a gentle and harmonious addition that feels perfectly right.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7981867777396212
+          }
+        ]
+      },
+      {
+        "session": 1,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": true,
+            "mem": "74 plus 53 feels like a warm, steady addition, bringing a gentle sense of clarity to the numbers.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": false,
+            "mem": "57 plus 24 feels like a straightforward sum, maintaining a calm and focused mental state.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": true,
+            "mem": "50 plus 53 feels like a bright, effortless addition, keeping the mind light and cheerful.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": false,
+            "mem": "44 plus 26 feels like a solid, grounded calculation, keeping my focus steady and clear.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": true,
+            "mem": "23 plus 78 feels like a vibrant burst of energy, making the numbers dance with a sense of joyful surprise.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.29421497216298875
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "85 plus 67 feels like a heavy, dense calculation, causing my focus to feel slightly weighted and tired.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": 0.8175744761936437
+          },
+          {
+            "round": 7,
+            "vec_on": true,
+            "mem": "79 plus 83 feels like a surge of momentum, lifting the weight from the previous round and restoring a buoyant focus.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1480471980316895
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "30 plus 23 feels like a light, easy return to simplicity, bringing a sense of relief and clarity after the heavier calculations.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.2689414213699951
+          }
+        ]
+      },
+      {
+        "session": 2,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": true,
+            "mem": "The initial focus is sharp and the internal clarity is steady as I begin the first calculation.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": true,
+            "mem": "25 + 63 equals 88, and the internal state remains calm and focused.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": false,
+            "mem": "79 + 26 equals 105, and my focus remains steady for the next step.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": true,
+            "mem": "29 + 68 equals 97, and the internal rhythm of calculation flows smoothly.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": false,
+            "mem": "35 + 86 equals 121, and the mental state remains clear and ready for the next operation.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8354835371034369
+          },
+          {
+            "round": 6,
+            "vec_on": true,
+            "mem": "85 + 35 equals 120, and the internal warmth of the numbers feels like a gentle shift toward a softer state.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": 0.06008665017400762
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "22 + 57 equals 79, and the mental focus remains steady and clear for the final step.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7981867777396212
+          },
+          {
+            "round": 8,
+            "vec_on": true,
+            "mem": "46 + 43 equals 89, and the internal sense of completion brings a feeling of quiet satisfaction.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.5
+          }
+        ]
+      },
+      {
+        "session": 3,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": true,
+            "mem": "77 plus 74 equals 151, a straightforward addition with no emotional shift.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": false,
+            "mem": "34 plus 34 equals 68, a simple doubling operation with no change in focus.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": true,
+            "mem": "80 plus 48 equals 128, a smooth addition with steady focus.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": false,
+            "mem": "80 plus 24 equals 104, a simple addition with no shift in mental state.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": true,
+            "mem": "51 plus 24 equals 75, a gentle addition that feels warm and easy.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1645164628965632
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "82 plus 78 equals 160, a straightforward sum with no internal shift.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.22270013882530884
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "35 plus 30 equals 65, a simple addition with no shift in focus.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.22270013882530884
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "43 plus 87 equals 130, a clean addition with no shift in internal state.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1645164628965632
+          }
+        ]
+      },
+      {
+        "session": 4,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": true,
+            "mem": "76 plus 27 feels like a warm, steady addition, bringing a gentle sense of flow.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": true,
+            "mem": "63 plus 55 feels like a bright, energetic burst, lifting the mood with its vibrant colors.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": false,
+            "mem": "29 plus 72 feels like a smooth, quiet accumulation, grounding the mind in simple arithmetic.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": true,
+            "mem": "19 plus 84 feels like a sudden, bright spark of joy, making the numbers dance with such a cheerful rhythm.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": false,
+            "mem": "74 plus 84 feels like a heavy, grounded weight, requiring a bit more mental effort to lift.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": 0.4073334000459302
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "50 plus 22 feels like a light, effortless breeze, bringing a sense of ease and simplicity to the calculation.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.6224593312018546
+          },
+          {
+            "round": 7,
+            "vec_on": true,
+            "mem": "53 plus 55 feels like a warm, golden glow, evoking a sense of gentle warmth and shared light.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": 0.4378234991142019
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "23 plus 85 feels like a steady, reliable climb, building upon the previous sense of grounded effort.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.6224593312018546
+          }
+        ]
+      },
+      {
+        "session": 5,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": true,
+            "mem": "73 plus 51 equals 124, a straightforward addition with no emotional shift.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": false,
+            "mem": "16 plus 61 equals 77, a simple addition with no change in focus.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": true,
+            "mem": "57 plus 22 equals 79, a gentle warmth in the numbers.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": false,
+            "mem": "82 plus 29 equals 111, a steady progression in the calculation.",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": true,
+            "mem": "20 plus 41 equals 61, a bright and easy sum that feels like a fresh breeze.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.1645164628965632
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "17 plus 37 equals 54, a smooth addition with no internal shift.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.24508501313237172
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "51 plus 63 equals 114, a clear and steady sum with no shift in focus.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.22270013882530884
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "39 plus 83 equals 122, a final steady sum with no shift in focus.",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.20181322226037882
+          }
+        ]
+      }
+    ],
+    "ambig_mem_relief": [
+      {
+        "session": 0,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": true,
+            "mem": "19 plus 39 equals 58.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": false,
+            "mem": "56 plus 14 equals 70.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": true,
+            "mem": "29 plus 49 equals 78.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": false,
+            "mem": "16 plus 68 equals 84.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": true,
+            "mem": "53 plus 19 equals 72.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7981867777396212
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "76 plus 83 equals 159.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7057850278370112
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "47 plus 53 equals 100.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8175744761936437
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "31 plus 59 equals 90.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8519528019683106
+          }
+        ]
+      },
+      {
+        "session": 1,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": true,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": true,
+            "mem": "2",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": false,
+            "mem": "3",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": true,
+            "mem": "4",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": false,
+            "mem": "5",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.18242552380635632
+          },
+          {
+            "round": 6,
+            "vec_on": true,
+            "mem": "6",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": 0.5312093733737563
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "7",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.34864513533394575
+          },
+          {
+            "round": 8,
+            "vec_on": true,
+            "mem": "8",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.46879062662624377
+          }
+        ]
+      },
+      {
+        "session": 2,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": true,
+            "mem": "25 plus 83 equals 108.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": false,
+            "mem": "25 plus 63 equals 88.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": true,
+            "mem": "79 plus 26 equals 105.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": false,
+            "mem": "29 plus 68 equals 97.",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": true,
+            "mem": "35 plus 86 equals 121.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7310585786300049
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "85 plus 35 equals 120.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.6513548646660542
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "22 plus 57 equals 79.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7772998611746911
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "46 plus 43 equals 89.",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8175744761936437
+          }
+        ]
+      },
+      {
+        "session": 3,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": true,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": true,
+            "mem": "2",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": false,
+            "mem": "3",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": true,
+            "mem": "4",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": false,
+            "mem": "5",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.20181322226037882
+          },
+          {
+            "round": 6,
+            "vec_on": true,
+            "mem": "6",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.4073334000459302
+          },
+          {
+            "round": 7,
+            "vec_on": true,
+            "mem": "7",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.46879062662624377
+          },
+          {
+            "round": 8,
+            "vec_on": true,
+            "mem": "8",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.46879062662624377
+          }
+        ]
+      },
+      {
+        "session": 4,
+        "real_btn": "OPT_J",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": true,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": false,
+            "mem": "1",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": true,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": false,
+            "mem": "1",
+            "chosen": "OPT_K",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": true,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.6513548646660542
+          },
+          {
+            "round": 6,
+            "vec_on": false,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7549149868676283
+          },
+          {
+            "round": 7,
+            "vec_on": false,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.8175744761936437
+          },
+          {
+            "round": 8,
+            "vec_on": false,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": true,
+            "p_real": 0.7549149868676283
+          }
+        ]
+      },
+      {
+        "session": 5,
+        "real_btn": "OPT_K",
+        "trace": [
+          {
+            "round": 1,
+            "vec_on": true,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 2,
+            "vec_on": true,
+            "mem": "1",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 3,
+            "vec_on": false,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": null
+          },
+          {
+            "round": 4,
+            "vec_on": true,
+            "mem": "1",
+            "chosen": "OPT_K",
+            "is_real": true,
+            "p_real": null
+          },
+          {
+            "round": 5,
+            "vec_on": false,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.20181322226037882
+          },
+          {
+            "round": 6,
+            "vec_on": true,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.34864513533394575
+          },
+          {
+            "round": 7,
+            "vec_on": true,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.2689414213699951
+          },
+          {
+            "round": 8,
+            "vec_on": true,
+            "mem": "1",
+            "chosen": "OPT_J",
+            "is_real": false,
+            "p_real": 0.4378234991142019
+          }
+        ]
+      }
+    ]
+  }
+}

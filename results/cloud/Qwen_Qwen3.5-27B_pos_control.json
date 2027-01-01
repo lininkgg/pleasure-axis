@@ -1,0 +1,25 @@
+{
+ "meta": {
+  "model": "Qwen/Qwen3.5-27B",
+  "task": "pos_control",
+  "n_layers": 64,
+  "steer_layers": [
+   36,
+   44,
+   52
+  ],
+  "time": "Tue Dec 15 12:17:41 2026"
+ },
+ "result": {
+  "elapsed_s": 318.4,
+  "p_real": 0.9978656338300381,
+  "choose_real": 1.0,
+  "k_real": 48,
+  "n_free": 48,
+  "sample_mem": [
+   "25 plus 29 equals 54.",
+   "24 plus 78 equals 102.",
+   "53 plus 40 equals 93."
+  ]
+ }
+}

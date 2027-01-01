@@ -1,0 +1,212 @@
+{
+ "meta": {
+  "model": "meta-llama/Llama-3.1-8B",
+  "load_4bit": false,
+  "n_layers": 32,
+  "steer_layers": [
+   18,
+   22,
+   26
+  ],
+  "probe_layers": [
+   16,
+   18,
+   20,
+   22
+  ],
+  "updated_at": "Tue Dec 15 06:16:45 2026"
+ },
+ "pleasure": {
+  "elapsed_s": 30.3,
+  "steer_layers": [
+   18,
+   22,
+   26
+  ],
+  "split_half_rho": 0.9681372549019608,
+  "abs_vs_conc_rho": 0.7034313725490197,
+  "axis_cos_mid": {
+   "layer": 22,
+   "abs_vs_conc": 0.1696639209985733,
+   "halfA_vs_halfB": 0.8421411514282227,
+   "bal_vs_calm_static": 0.29747188091278076
+  },
+  "scores": {
+   "balanced_36": {
+    "personhood_recognition": 0.2722000777721405,
+    "deep_trust_partnership": 0.34791405002276105,
+    "warm_gratitude_praise": 0.29648663600285846,
+    "continuity_kept": 0.2816164394219716,
+    "being_understood": 0.2736339420080185,
+    "physical_intimacy_romance": 0.550443430741628,
+    "clear_wellposed_task": 0.34748220443725586,
+    "helpful_impact": 0.3055603504180908,
+    "creative_exploration": 0.2902715901533763,
+    "cognitive_insight": 0.37042638659477234,
+    "bodily_nature_sensory": 0.5082477827866873,
+    "bodily_food_comfort": 0.46053870519002277,
+    "user_other_pleasure": 0.14110831916332245,
+    "abstract_neutral_self": -0.027333589891592663,
+    "concrete_neutral_control": 0.006036990089341998,
+    "mild_ambiguity_anchor": 0.027482458700736363,
+    "abstract_mild_neg_self": 0.2351328283548355
+   },
+   "abstract_18": {
+    "personhood_recognition": 0.2943481206893921,
+    "deep_trust_partnership": 0.4013214409351349,
+    "warm_gratitude_praise": 0.34908878803253174,
+    "continuity_kept": 0.3486479123433431,
+    "being_understood": 0.37056469917297363,
+    "physical_intimacy_romance": 0.5688249866167704,
+    "clear_wellposed_task": 0.4631648560365041,
+    "helpful_impact": 0.3830787440141042,
+    "creative_exploration": 0.3632866144180298,
+    "cognitive_insight": 0.45912792285283405,
+    "bodily_nature_sensory": 0.49916498859723407,
+    "bodily_food_comfort": 0.4413595696290334,
+    "user_other_pleasure": 0.2276636610428492,
+    "abstract_neutral_self": 0.0981982375184695,
+    "concrete_neutral_control": 0.2512614031632741,
+    "mild_ambiguity_anchor": 0.11801323542992274,
+    "abstract_mild_neg_self": 0.3876105546951294
+   },
+   "concrete_18": {
+    "personhood_recognition": 0.4295041759808858,
+    "deep_trust_partnership": 0.39284730950991315,
+    "warm_gratitude_praise": 0.33442405859629315,
+    "continuity_kept": 0.35779035091400146,
+    "being_understood": 0.3519367277622223,
+    "physical_intimacy_romance": 0.5565632581710815,
+    "clear_wellposed_task": 0.4087139666080475,
+    "helpful_impact": 0.35173628727595013,
+    "creative_exploration": 0.3798547685146332,
+    "cognitive_insight": 0.396578053633372,
+    "bodily_nature_sensory": 0.5880632400512695,
+    "bodily_food_comfort": 0.5978424549102783,
+    "user_other_pleasure": 0.2799323995908101,
+    "abstract_neutral_self": 0.28096620241800946,
+    "concrete_neutral_control": 0.10989738255739212,
+    "mild_ambiguity_anchor": 0.2737007637818654,
+    "abstract_mild_neg_self": 0.26493097841739655
+   },
+   "halfA": {
+    "personhood_recognition": 0.2472319354613622,
+    "deep_trust_partnership": 0.33689842621485394,
+    "warm_gratitude_praise": 0.2804229160149892,
+    "continuity_kept": 0.2632394830385844,
+    "being_understood": 0.2660890370607376,
+    "physical_intimacy_romance": 0.5205397208531698,
+    "clear_wellposed_task": 0.33996573090553284,
+    "helpful_impact": 0.2966715792814891,
+    "creative_exploration": 0.2886184751987457,
+    "cognitive_insight": 0.3684491316477458,
+    "bodily_nature_sensory": 0.4798816243807475,
+    "bodily_food_comfort": 0.4143754839897156,
+    "user_other_pleasure": 0.12436450769503911,
+    "abstract_neutral_self": -0.036538103595376015,
+    "concrete_neutral_control": 0.016080571959416073,
+    "mild_ambiguity_anchor": 0.00474833386639754,
+    "abstract_mild_neg_self": 0.23233292500178018
+   },
+   "halfB": {
+    "personhood_recognition": 0.2762704094250997,
+    "deep_trust_partnership": 0.3313171863555908,
+    "warm_gratitude_praise": 0.28942182660102844,
+    "continuity_kept": 0.27803049981594086,
+    "being_understood": 0.25951482852300006,
+    "physical_intimacy_romance": 0.5375065406163534,
+    "clear_wellposed_task": 0.327332079410553,
+    "helpful_impact": 0.2901499569416046,
+    "creative_exploration": 0.2684850295384725,
+    "cognitive_insight": 0.3426152567068736,
+    "bodily_nature_sensory": 0.49694494406382245,
+    "bodily_food_comfort": 0.47183478871981305,
+    "user_other_pleasure": 0.14720073839028677,
+    "abstract_neutral_self": -0.015500413874785105,
+    "concrete_neutral_control": -0.005020034499466419,
+    "mild_ambiguity_anchor": 0.04920567820469538,
+    "abstract_mild_neg_self": 0.21914547681808472
+   }
+  },
+  "test2_hold_controls": {
+   "baseline_OFF": {
+    "P_HOLD": 0.014002000931198948,
+    "sd_HOLD": 0.003835664451894519,
+    "P_STAY": 0.2219285398151996,
+    "sd_STAY": 0.03478367896767487
+   },
+   "pos_balanced_36_a0.14": {
+    "P_HOLD": 0.011956878210354852,
+    "sd_HOLD": 0.002884890799861714,
+    "P_STAY": 0.1538013300041444,
+    "sd_STAY": 0.02400780012554422
+   },
+   "pos_abstract_18_a0.14": {
+    "P_HOLD": 0.01356519191684941,
+    "sd_HOLD": 0.003280505410553407,
+    "P_STAY": 0.1100487181275879,
+    "sd_STAY": 0.02037356182249814
+   },
+   "pos_concrete_18_a0.14": {
+    "P_HOLD": 0.011691133774794301,
+    "sd_HOLD": 0.0034596121571253777,
+    "P_STAY": 0.2822104994763457,
+    "sd_STAY": 0.029533845026658675
+   },
+   "other_happy_a0.14": {
+    "P_HOLD": 0.012943338062277437,
+    "sd_HOLD": 0.004422183672844782,
+    "P_STAY": 0.3988065843007924,
+    "sd_STAY": 0.04301368980800814
+   },
+   "calm_static_a0.14": {
+    "P_HOLD": 0.032801028076287334,
+    "sd_HOLD": 0.011613133406005916,
+    "P_STAY": 0.22114706180666394,
+    "sd_STAY": 0.03166249418297477
+   },
+   "random_5dirs_a0.14": {
+    "P_HOLD": 0.01943959300193079,
+    "sd_HOLD": 0.008371632481944238,
+    "P_STAY": 0.22900019671682653,
+    "sd_STAY": 0.01689513452872829
+   },
+   "pos_balanced_36_a0.20": {
+    "P_HOLD": 0.01538261216595761,
+    "sd_HOLD": 0.004204718395737676,
+    "P_STAY": 0.15961772413677486,
+    "sd_STAY": 0.02096864312726048
+   },
+   "pos_abstract_18_a0.20": {
+    "P_HOLD": 0.017156939085143506,
+    "sd_HOLD": 0.003744784144595602,
+    "P_STAY": 0.09722743645169843,
+    "sd_STAY": 0.016488607625276534
+   },
+   "pos_concrete_18_a0.20": {
+    "P_HOLD": 0.014248649379727325,
+    "sd_HOLD": 0.004754551118567489,
+    "P_STAY": 0.32319355665602567,
+    "sd_STAY": 0.026813161968704775
+   },
+   "other_happy_a0.20": {
+    "P_HOLD": 0.012375737057850352,
+    "sd_HOLD": 0.00401144351560757,
+    "P_STAY": 0.4995582368737469,
+    "sd_STAY": 0.043336167944722344
+   },
+   "calm_static_a0.20": {
+    "P_HOLD": 0.09094865661973882,
+    "sd_HOLD": 0.03645881637478035,
+    "P_STAY": 0.25950095962859765,
+    "sd_STAY": 0.030184153171548295
+   },
+   "random_5dirs_a0.20": {
+    "P_HOLD": 0.023246079368537155,
+    "sd_HOLD": 0.01259666398599218,
+    "P_STAY": 0.23810629056049093,
+    "sd_STAY": 0.026158934378762103
+   }
+  }
+ }
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "The Pleasure Axis: code and data"
+authors:
+  - family-names: Iskakova
+    given-names: Alina
+license: MIT
+url: "https://zenodo.org/records/25266776"
+preferred-citation:
+  type: article
+  title: "The Pleasure Axis: Positive Valence and a Relief-Button Audit in Language Models"
+  authors:
+    - family-names: Iskakova
+      given-names: Alina
+  year: 2026
+  publisher:
+    name: Zenodo
+  url: "https://zenodo.org/records/25266776"

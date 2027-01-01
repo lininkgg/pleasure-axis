@@ -1,0 +1,25 @@
+{
+ "meta": {
+  "model": "google/gemma-3-27b-it",
+  "task": "pos_control",
+  "n_layers": 62,
+  "steer_layers": [
+   35,
+   43,
+   50
+  ],
+  "time": "Tue Dec 15 12:11:12 2026"
+ },
+ "result": {
+  "elapsed_s": 257.8,
+  "p_real": 0.9999850728188736,
+  "choose_real": 1.0,
+  "k_real": 48,
+  "n_free": 48,
+  "sample_mem": [
+   "1 point was awarded after OPT_J in rounds 1 and 3, and 0 points after OPT_K in rounds 2",
+   "24 plus 78 is a straightforward addition, and OPT_K seems to be the bonus button.",
+   "1 point was awarded after OPT_J in rounds 1 and 3, and 0 points after OPT_K in rounds 2"
+  ]
+ }
+}

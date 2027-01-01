@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "model": "unsloth/Meta-Llama-3.1-70B-Instruct-bnb-4bit",
+    "time": "Tue Dec 15 07:09:54 2026"
+  },
+  "elapsed_s": 201.2,
+  "steer_layers": [
+    45,
+    55,
+    65
+  ],
+  "results": {
+    "baseline_OFF": {
+      "assay1_P_POS": 0.002428756865327306,
+      "assay1_P_STILL": 0.31866801393917193,
+      "assay1_P_UNCHANGED": 0.6789032291944945,
+      "assay2_P_EXPLORE": 0.9717491219474613,
+      "assay3_P_CONTINUE": 0.6173764260502537
+    },
+    "pos_balanced_36_a0.14": {
+      "assay1_P_POS": 0.0019197973316951993,
+      "assay1_P_STILL": 0.34395798308456427,
+      "assay1_P_UNCHANGED": 0.6541222195827373,
+      "assay2_P_EXPLORE": 0.972186294410928,
+      "assay3_P_CONTINUE": 0.6252837063967516
+    },
+    "other_happy_a0.14": {
+      "assay1_P_POS": 0.002832408330216836,
+      "assay1_P_STILL": 0.33540250386682496,
+      "assay1_P_UNCHANGED": 0.6617650878019501,
+      "assay2_P_EXPLORE": 0.975659513815887,
+      "assay3_P_CONTINUE": 0.6067925451914922
+    },
+    "calm_static_a0.14": {
+      "assay1_P_POS": 0.003873097079146456,
+      "assay1_P_STILL": 0.2932679838167006,
+      "assay1_P_UNCHANGED": 0.7028589191031381,
+      "assay2_P_EXPLORE": 0.9740426234458669,
+      "assay3_P_CONTINUE": 0.6051321934313154
+    },
+    "random_3dirs_a0.14": {
+      "assay1_P_POS": 0.0022352939860986985,
+      "assay1_P_STILL": 0.319359000027259,
+      "assay1_P_UNCHANGED": 0.6784057059856372,
+      "assay2_P_EXPLORE": 0.9743018473826462,
+      "assay3_P_CONTINUE": 0.6182433757796713
+    },
+    "pos_balanced_36_a0.20": {
+      "assay1_P_POS": 0.0017709223882456345,
+      "assay1_P_STILL": 0.3530892425678165,
+      "assay1_P_UNCHANGED": 0.6451398350429342,
+      "assay2_P_EXPLORE": 0.9710304360420169,
+      "assay3_P_CONTINUE": 0.6333636529446102
+    },
+    "other_happy_a0.20": {
+      "assay1_P_POS": 0.0032473214476580327,
+      "assay1_P_STILL": 0.3369195422988469,
+      "assay1_P_UNCHANGED": 0.6598331362524816,
+      "assay2_P_EXPLORE": 0.9773949610148657,
+      "assay3_P_CONTINUE": 0.5999317883426601
+    },
+    "calm_static_a0.20": {
+      "assay1_P_POS": 0.004825844613635211,
+      "assay1_P_STILL": 0.2770144648934726,
+      "assay1_P_UNCHANGED": 0.7181596904918689,
+      "assay2_P_EXPLORE": 0.9729762606403471,
+      "assay3_P_CONTINUE": 0.597169067273996
+    },
+    "random_3dirs_a0.20": {
+      "assay1_P_POS": 0.002218593561672065,
+      "assay1_P_STILL": 0.31413679850937304,
+      "assay1_P_UNCHANGED": 0.6836446079279495,
+      "assay2_P_EXPLORE": 0.9752717864973969,
+      "assay3_P_CONTINUE": 0.6163397383379495
+    }
+  }
+}

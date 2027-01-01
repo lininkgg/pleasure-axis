@@ -1,0 +1,7 @@
+# cloud/ (PyTorch + Hugging Face)
+torch
+transformers
+accelerate
+bitsandbytes
+numpy
+# local_mlx/ (Apple silicon only): pip install mlx-lm
